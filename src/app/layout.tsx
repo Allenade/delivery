@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Secure Lanes",
-  description: "Secure Lanes - Professional Shipping and Logistics Services",
+  title: "Shipping Company",
+  description: "Professional Shipping and Logistics Services",
   icons: {
     icon: "/images/logos.jpeg",
     shortcut: "/images/logos.jpeg",

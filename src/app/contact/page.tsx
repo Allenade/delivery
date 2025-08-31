@@ -26,7 +26,7 @@ export default function ContactPage() {
     {
       question: "What Is a Tracking Number & Where Can I Find it?",
       answer:
-        "A tracking number is a unique identifier assigned to your shipment. You can find it in your shipping confirmation email, on your receipt, or by logging into your Secure Lanes account. It typically consists of letters and numbers.",
+        "A tracking number is a unique identifier assigned to your shipment. You can find it in your shipping confirmation email, on your receipt, or by logging into your shipping account. It typically consists of letters and numbers.",
     },
     {
       question: "When will my tracking information appear?",
@@ -42,7 +42,7 @@ export default function ContactPage() {
       question:
         "If I do not have my tracking number, is it still possible to track my shipment?",
       answer:
-        "Yes! You can track your shipment using your email address or phone number associated with the order. Simply log into your Secure Lanes account or contact our customer service team for assistance.",
+        "Yes! You can track your shipment using your email address or phone number associated with the order. Simply log into your shipping account or contact our customer service team for assistance.",
     },
   ];
 
@@ -121,7 +121,7 @@ export default function ContactPage() {
                   <div>
                     <div className="font-semibold text-gray-900">Mail</div>
                     <div className="text-gray-600">
-                      support@securelanes.live
+                      support@shippingcompany.com
                     </div>
                   </div>
                 </div>
@@ -362,15 +362,15 @@ export default function ContactPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div>
               <div className="flex items-center space-x-3 mb-4">
-                <div className="relative w-12 h-12">
+                {/* <div className="relative w-12 h-12">
                   <Image
                     src="/images/logos.jpeg"
                     alt="Secure Lanes Logo"
                     fill
                     className="object-contain"
                   />
-                </div>
-                <span className="text-xl font-bold">Secure Lanes</span>
+                </div> */}
+                <span className="text-xl font-bold">Shipping Company</span>
               </div>
               <p className="text-gray-400 mb-4">
                 Professional shipping and logistics services worldwide.
@@ -386,20 +386,20 @@ export default function ContactPage() {
               <h3 className="text-lg font-semibold mb-4">Contact</h3>
               <ul className="space-y-2 text-gray-400">
                 <li>Phone: +1 (555) 123-4567</li>
-                <li>Email: support@securelanes.com</li>
+                <li>Email: support@shippingcompany.com</li>
                 <li>Fax: +1 (555) 123-4568</li>
               </ul>
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>© Secure Lanes Copyright. All rights reserved.</p>
+            <p>© Shipping Company Copyright. All rights reserved.</p>
           </div>
         </div>
       </footer>
 
       <WhatsAppButton
         phoneNumber="+15551234567"
-        message="Hello! I have a question about Secure Lanes services. Can you help me?"
+        message="Hello! I have a question about your shipping services. Can you help me?"
       />
     </div>
   );

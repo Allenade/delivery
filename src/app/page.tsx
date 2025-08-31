@@ -33,7 +33,7 @@ export default function Home() {
               </h1>
               <p className="text-xl text-white/90 mb-8 leading-relaxed">
                 Get real-time updates on your cargo with our advanced tracking
-                system. Experience seamless logistics with Secure Lanes.
+                system. Experience seamless logistics with our shipping company.
               </p>
 
               <div className="flex justify-center">
@@ -63,9 +63,9 @@ export default function Home() {
                     Trusted by Thousands
                   </h3>
                   <p className="text-white/90 mb-6">
-                    Join thousands of satisfied customers who trust Secure Lanes
-                    for their logistics needs. Our commitment to excellence and
-                    customer satisfaction sets us apart.
+                    Join thousands of satisfied customers who trust our shipping
+                    company for their logistics needs. Our commitment to
+                    excellence and customer satisfaction sets us apart.
                   </p>
                   <div className="flex justify-center space-x-6 text-sm">
                     <div className="text-center">
@@ -193,15 +193,15 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="flex items-center space-x-3">
-              <div className="relative w-10 h-10">
+              {/* <div className="relative w-10 h-10">
                 <Image
                   src="/images/logos.jpeg"
                   alt="Secure Lanes Logo"
                   fill
                   className="object-contain"
                 />
-              </div>
-              <span className="text-xl font-bold">Secure Lanes</span>
+              </div> */}
+              <span className="text-xl font-bold">Shipping Company</span>
             </div>
 
             <div>
@@ -237,14 +237,14 @@ export default function Home() {
           </div>
 
           <div className="border-t border-gray-800 mt-8 pt-8 text-center">
-            <p className="text-gray-400">© Secure Lanes Copyright</p>
+            <p className="text-gray-400">© Shipping Company Copyright</p>
           </div>
         </div>
       </footer>
 
       <WhatsAppButton
         phoneNumber="+1234567890"
-        message="Hello! I'm interested in Secure Lanes shipping services. Can you help me with a quote?"
+        message="Hello! I'm interested in your shipping services. Can you help me with a quote?"
       />
     </div>
   );

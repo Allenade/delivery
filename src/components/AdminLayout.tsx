@@ -67,19 +67,17 @@ export default function AdminLayout({ children }: AdminLayoutProps) {
           {/* Logo */}
           <div className="flex items-center justify-between p-6 border-b border-gray-200">
             <div className="flex items-center space-x-3">
-              <div className="relative w-10 h-10">
+              {/* <div className="relative w-10 h-10">
                 <Image
                   src="/images/logos.jpeg"
                   alt="Secure Lanes Logo"
                   fill
                   className="object-contain"
                 />
-              </div>
+              </div> */}
               <div>
-                <h1 className="text-lg font-bold text-gray-900">
-                  Secure Lanes
-                </h1>
-                <p className="text-xs text-gray-500">Admin Panel</p>
+                <h1 className="text-lg font-bold text-gray-900">Admin Panel</h1>
+                <p className="text-xs text-gray-500">Management System</p>
               </div>
             </div>
             {/* Mobile close button */}

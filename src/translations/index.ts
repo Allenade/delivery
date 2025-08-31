@@ -33,7 +33,7 @@ export const translations = {
     company: "Company",
     contact: "Contact",
     headquarters: "Headquarters",
-    copyright: "© Secure Lanes Copyright",
+    copyright: "© Shipping Company Copyright",
 
     // WhatsApp
     messageUs: "Message us",
@@ -76,7 +76,7 @@ export const translations = {
     company: "Empresa",
     contact: "Contacto",
     headquarters: "Sede Principal",
-    copyright: "© Secure Lanes Copyright",
+    copyright: "© Shipping Company Copyright",
 
     // WhatsApp
     messageUs: "Envíanos un mensaje",
@@ -119,7 +119,7 @@ export const translations = {
     company: "Entreprise",
     contact: "Contact",
     headquarters: "Siège Social",
-    copyright: "© Secure Lanes Copyright",
+    copyright: "© Shipping Company Copyright",
 
     // WhatsApp
     messageUs: "Envoyez-nous un message",
@@ -162,7 +162,7 @@ export const translations = {
     company: "Unternehmen",
     contact: "Kontakt",
     headquarters: "Hauptsitz",
-    copyright: "© Secure Lanes Copyright",
+    copyright: "© Shipping Company Copyright",
 
     // WhatsApp
     messageUs: "Senden Sie uns eine Nachricht",
@@ -204,7 +204,7 @@ export const translations = {
     company: "Công Ty",
     contact: "Liên Hệ",
     headquarters: "Trụ Sở Chính",
-    copyright: "© Secure Lanes Copyright",
+    copyright: "© Shipping Company Copyright",
 
     // WhatsApp
     messageUs: "Gửi tin nhắn cho chúng tôi",

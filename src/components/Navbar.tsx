@@ -20,16 +20,16 @@ export default function Navbar() {
               href="/"
               className="flex items-center space-x-3 hover:opacity-80 transition-opacity"
             >
-              <div className="relative w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12">
+              {/* <div className="relative w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12">
                 <Image
                   src="/images/logos.jpeg"
                   alt="Secure Lanes Logo"
                   fill
                   className="object-contain"
                 />
-              </div>
+              </div> */}
               <span className="text-base sm:text-lg lg:text-xl font-bold text-gray-900">
-                Secure Lanes
+                Shipping Company
               </span>
             </Link>
           </div>

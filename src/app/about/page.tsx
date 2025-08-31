@@ -16,7 +16,7 @@ export default function AboutPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-5xl font-bold mb-4">About Us</h1>
           <p className="text-xl mb-8 opacity-90">
-            Secure Lanes at your doorstep in the blink of an eye
+            Our shipping company at your doorstep in the blink of an eye
           </p>
           <div className="w-24 h-1 bg-white mx-auto"></div>
         </div>
@@ -29,11 +29,11 @@ export default function AboutPage() {
             <p className="text-lg text-gray-700 leading-relaxed">
               When Michael Carter, Sarah Whitmore, and Jason Lee founded Secure
               Lanes in 2010, they had no idea they would transform the logistics
-              industry. Today, Secure Lanes stands as a global leader in secure
-              logistics. With a dedicated team of over 150,000 employees across
-              180 countries, we work tirelessly to help you break barriers,
-              expand into new markets, and scale your business. Or simply
-              deliver a special package to someone you care about.
+              industry. Today, our shipping company stands as a global leader in
+              secure logistics. With a dedicated team of over 150,000 employees
+              across 180 countries, we work tirelessly to help you break
+              barriers, expand into new markets, and scale your business. Or
+              simply deliver a special package to someone you care about.
             </p>
           </div>
         </div>
@@ -84,9 +84,9 @@ export default function AboutPage() {
               <div className="p-6">
                 <h3 className="text-xl font-bold mb-3">Sustainability</h3>
                 <p className="text-gray-700">
-                  Secure Lanes is dedicated to sustainability by adopting
-                  eco-friendly practices that reduce carbon emissions and
-                  promote green logistics.
+                  Our shipping company is dedicated to sustainability by
+                  adopting eco-friendly practices that reduce carbon emissions
+                  and promote green logistics.
                 </p>
               </div>
             </div>
@@ -104,7 +104,7 @@ export default function AboutPage() {
               <div className="p-6">
                 <h3 className="text-xl font-bold mb-3">Technology</h3>
                 <p className="text-gray-700">
-                  Through advanced technology partnerships, Secure Lanes
+                  Through advanced technology partnerships, our shipping company
                   collaborates with companies that share a commitment to
                   innovative solutions, creating efficient supply chains.
                 </p>
@@ -124,9 +124,10 @@ export default function AboutPage() {
               <div className="p-6">
                 <h3 className="text-xl font-bold mb-3">Careers</h3>
                 <p className="text-gray-700">
-                  With a focus on innovation and efficiency, Secure Lanes offers
-                  promising career opportunities for individuals passionate
-                  about making a difference in the logistics industry.
+                  With a focus on innovation and efficiency, our shipping
+                  company offers promising career opportunities for individuals
+                  passionate about making a difference in the logistics
+                  industry.
                 </p>
               </div>
             </div>
@@ -162,7 +163,7 @@ export default function AboutPage() {
               <h3 className="text-xl font-bold mb-4">Flexibility</h3>
               <p className="text-gray-700">
                 Providing a seamless delivery experience for customers through
-                the integrated Secure Lanes Network. Empowering businesses to
+                the integrated shipping network. Empowering businesses to
                 optimize their operations with advanced logistics services,
                 automation, and real-time supply chain visibility.
               </p>
@@ -186,8 +187,8 @@ export default function AboutPage() {
               <h3 className="text-xl font-bold mb-4">Efficiency</h3>
               <p className="text-gray-700">
                 Enhancing how we collect, transport, and deliver packages with
-                the Secure Lanes Network. Committed to sustainability efforts,
-                such as lowering emissions and helping businesses monitor their
+                the shipping network. Committed to sustainability efforts, such
+                as lowering emissions and helping businesses monitor their
                 carbon footprints. We consistently meet customer and regulatory
                 standards, backed by our global ISO 9001 certification.
               </p>
@@ -236,15 +237,15 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div>
               <div className="flex items-center space-x-3 mb-4">
-                <div className="relative w-12 h-12">
+                {/* <div className="relative w-12 h-12">
                   <Image
                     src="/images/logos.jpeg"
                     alt="Secure Lanes Logo"
                     fill
                     className="object-contain"
                   />
-                </div>
-                <span className="text-xl font-bold">Secure Lanes</span>
+                </div> */}
+                <span className="text-xl font-bold">Shipping Company</span>
               </div>
               <p className="text-gray-400">
                 Professional shipping and logistics services worldwide.
@@ -295,12 +296,12 @@ export default function AboutPage() {
               <ul className="space-y-2 text-gray-400">
                 <li>Headquarters: New York, NY</li>
                 <li>Phone: +1 (555) 123-4567</li>
-                <li>Email: info@securelanes.com</li>
+                <li>Email: info@shippingcompany.com</li>
               </ul>
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>© Secure Lanes Copyright. All rights reserved.</p>
+            <p>© Shipping Company Copyright. All rights reserved.</p>
           </div>
         </div>
       </footer>

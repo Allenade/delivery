@@ -1,0 +1,222 @@
+{
+  "exported_at": "2025-08-31T13:44:33.327Z",
+  "tables": {
+    "whatsapp_numbers": [
+      {
+        "id": "998dde56-0926-4980-a588-d09da59b5483",
+        "phone_number": "(5756136440",
+        "name": "Main",
+        "is_primary": true,
+        "is_active": true,
+        "created_at": "2025-08-23T15:59:10.405499+00:00",
+        "updated_at": "2025-08-23T15:59:10.405499+00:00"
+      }
+    ],
+    "pages": [
+      {
+        "id": "64f97544-2b65-49cc-bb32-84d8a59ff952",
+        "page_id": "home",
+        "title": "Home",
+        "description": "Main landing page",
+        "is_active": true,
+        "created_at": "2025-08-23T15:38:44.190166+00:00",
+        "updated_at": "2025-08-23T15:38:44.190166+00:00"
+      },
+      {
+        "id": "fa31dceb-21a0-4a8a-9630-886a152bcffd",
+        "page_id": "about",
+        "title": "About Us",
+        "description": "About Secure Lanes",
+        "is_active": true,
+        "created_at": "2025-08-23T15:38:44.190166+00:00",
+        "updated_at": "2025-08-23T15:38:44.190166+00:00"
+      },
+      {
+        "id": "ce2266f8-a15b-48c0-8cfc-0a4e78aedbf5",
+        "page_id": "contact",
+        "title": "Contact Us",
+        "description": "Contact information and form",
+        "is_active": true,
+        "created_at": "2025-08-23T15:38:44.190166+00:00",
+        "updated_at": "2025-08-23T15:38:44.190166+00:00"
+      },
+      {
+        "id": "09b0300c-d511-4f0c-942a-0336b2c39f97",
+        "page_id": "track",
+        "title": "Track Shipment",
+        "description": "Shipment tracking page",
+        "is_active": true,
+        "created_at": "2025-08-23T15:38:44.190166+00:00",
+        "updated_at": "2025-08-23T15:38:44.190166+00:00"
+      }
+    ],
+    "page_content": [
+      {
+        "id": "42dddf0a-191d-4d0c-9016-583fda6e9227",
+        "page_id": "home",
+        "section_id": "services",
+        "content": "International Shipping, Express Delivery, Warehousing, Customs Clearance",
+        "type": "text",
+        "created_at": "2025-08-23T15:38:44.190166+00:00",
+        "updated_at": "2025-08-23T15:38:44.190166+00:00"
+      },
+      {
+        "id": "4df931ab-9237-45db-924e-37d6bd4c653e",
+        "page_id": "about",
+        "section_id": "mission",
+        "content": "Our mission is to provide reliable and secure shipping solutions worldwide.",
+        "type": "text",
+        "created_at": "2025-08-23T15:38:44.190166+00:00",
+        "updated_at": "2025-08-23T15:38:44.190166+00:00"
+      },
+      {
+        "id": "af3f33e4-e66d-4256-a41e-c1a7ede52bf8",
+        "page_id": "contact",
+        "section_id": "info",
+        "content": "Get in touch with our team for all your shipping needs.",
+        "type": "text",
+        "created_at": "2025-08-23T15:38:44.190166+00:00",
+        "updated_at": "2025-08-23T15:38:44.190166+00:00"
+      },
+      {
+        "id": "d358722b-c88f-4f35-bcad-7816b275e4a0",
+        "page_id": "home",
+        "section_id": "hero",
+        "content": "TEST UPDATE: Welcome to Secure Lanes - Professional Shipping and Logistics Services",
+        "type": "text",
+        "created_at": "2025-08-23T15:38:44.190166+00:00",
+        "updated_at": "2025-08-23T16:15:51.309+00:00"
+      }
+    ],
+    "contact_messages": [],
+    "shipments": [
+      {
+        "id": "3fcc3566-ffe9-460f-902b-067372e1072a",
+        "tracking_number": "SL-2025-800897",
+        "customer_name": "Daniel ",
+        "origin": "USA",
+        "destination": "Canada ",
+        "status": "pending",
+        "weight": 60,
+        "description": "Goods",
+        "created_at": "2025-08-24T09:59:07.353+00:00",
+        "updated_at": "2025-08-24T09:59:08.572+00:00"
+      },
+      {
+        "id": "9b690bd0-c61c-422b-828a-6397c1dec079",
+        "tracking_number": "SL-2025-485849",
+        "customer_name": "william gulli",
+        "origin": "Secure Lanes Facility, USA",
+        "destination": "Piazza Cavalieri di Vittorio Veneto, 4 - 20061 Carugate (MI) - Italy",
+        "status": "pending",
+        "weight": 20,
+        "description": "Metal security vault containing some private information.",
+        "created_at": "2025-08-24T23:22:21.922+00:00",
+        "updated_at": "2025-08-24T23:22:25.302+00:00"
+      }
+    ],
+    "tracking_events": [
+      {
+        "id": "cccbcfc4-3f43-4235-979e-2b1eb0464d94",
+        "tracking_number": "SL-2025-485849",
+        "status": "pending",
+        "location": "Secure Lanes Facility, USA",
+        "description": "Shipment created",
+        "timestamp": "2025-08-24T23:22:24.582+00:00",
+        "created_at": "2025-08-24T23:22:24.949367+00:00"
+      },
+      {
+        "id": "7b0ed085-3465-4696-974a-a8b3f7328ba6",
+        "tracking_number": "SL-2025-485849",
+        "status": "out_for_delivery",
+        "location": "New York Seaport",
+        "description": "Customs Facility",
+        "timestamp": "2025-08-25T15:33:02.903+00:00",
+        "created_at": "2025-08-25T15:33:03.650692+00:00"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "11ffa589-164e-4cdf-99ab-984e7af13950",
+        "question": "How long does international shipping take?",
+        "answer": "International shipping typically takes 3-7 business days depending on the destination.",
+        "category": "shipping",
+        "is_active": true,
+        "created_at": "2025-08-23T15:38:44.190166+00:00",
+        "updated_at": "2025-08-23T15:38:44.190166+00:00"
+      },
+      {
+        "id": "14f883b2-0903-4853-ae1b-5fb225675c3e",
+        "question": "Do you provide tracking numbers?",
+        "answer": "Yes, all shipments come with real-time tracking numbers.",
+        "category": "tracking",
+        "is_active": true,
+        "created_at": "2025-08-23T15:38:44.190166+00:00",
+        "updated_at": "2025-08-23T15:38:44.190166+00:00"
+      }
+    ],
+    "settings": [
+      {
+        "id": "c398dfb7-220b-4464-89d6-0b06ece7151e",
+        "key": "company_name",
+        "value": "Secure Lanes",
+        "description": "Company name",
+        "created_at": "2025-08-23T15:38:44.190166+00:00",
+        "updated_at": "2025-08-23T15:38:44.190166+00:00"
+      },
+      {
+        "id": "76a64346-4d89-4d04-b63d-4393e98eff76",
+        "key": "contact_email",
+        "value": "info@securelanes.com",
+        "description": "Primary contact email",
+        "created_at": "2025-08-23T15:38:44.190166+00:00",
+        "updated_at": "2025-08-23T15:38:44.190166+00:00"
+      },
+      {
+        "id": "68c5f408-4697-4bc7-8ed8-55ffeb249ce1",
+        "key": "contact_phone",
+        "value": "+1234567890",
+        "description": "Primary contact phone",
+        "created_at": "2025-08-23T15:38:44.190166+00:00",
+        "updated_at": "2025-08-23T15:38:44.190166+00:00"
+      }
+    ],
+    "users": [
+      {
+        "id": "872431fc-5f83-44ba-907c-203f0ba57665",
+        "email": "admin@securelanes.com",
+        "name": "Admin User",
+        "password_hash": "$2b$10$xTQK5r2PeV6zO8MzomZpLuSD7GnL5Bze1NpnYLXVdQHX1E3TOKUoi",
+        "created_at": "2025-08-23T14:49:19.316794+00:00",
+        "updated_at": "2025-08-23T14:49:19.316794+00:00"
+      }
+    ],
+    "dashboard_stats": [
+      {
+        "id": "67d183f8-7746-4a6d-9e43-d19d1a0cda16",
+        "total_shipments": 1234,
+        "active_tracking": 567,
+        "contact_messages": 89,
+        "revenue": 45678,
+        "last_updated": "2025-08-23T14:49:19.316794+00:00"
+      },
+      {
+        "id": "eeecae6e-88ef-4b3c-a781-3e0f7247033d",
+        "total_shipments": 1234,
+        "active_tracking": 567,
+        "contact_messages": 89,
+        "revenue": 45678,
+        "last_updated": "2025-08-23T14:52:06.136931+00:00"
+      }
+    ],
+    "admin_users": {
+      "error": "Could not find the table 'public.admin_users' in the schema cache"
+    },
+    "admin_stats": {
+      "error": "Could not find the table 'public.admin_stats' in the schema cache"
+    },
+    "tracking_data": {
+      "error": "Could not find the table 'public.tracking_data' in the schema cache"
+    }
+  }
+}

@@ -63,7 +63,7 @@ export default function AdminLogin() {
             <div className="relative w-20 h-20">
               <Image
                 src="/images/logos.jpeg"
-                alt="Secure Lanes Logo"
+                alt="Admin Logo"
                 fill
                 className="object-contain"
               />

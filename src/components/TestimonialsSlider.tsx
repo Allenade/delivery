@@ -20,7 +20,7 @@ const testimonials = [
     company: "Houghton Chemical Corp",
     image: "/images/profile-2.jpg",
     content:
-      "We've been working with Secure Lanes for over two years now. Their team handles our complex shipping requirements with exceptional professionalism. The real-time tracking and proactive communication make our logistics operations seamless and reliable.",
+      "We've been working with this shipping company for over two years now. Their team handles our complex shipping requirements with exceptional professionalism. The real-time tracking and proactive communication make our logistics operations seamless and reliable.",
   },
   {
     id: 3,
@@ -29,7 +29,7 @@ const testimonials = [
     company: "TopSMMPanel.com",
     image: "/images/profile-3.jpg",
     content:
-      "Secure Lanes helped us navigate complex customs regulations and got our goods cleared efficiently. Their expertise in international shipping and attention to detail exceeded our expectations. Highly recommended for any business.",
+      "This shipping company helped us navigate complex customs regulations and got our goods cleared efficiently. Their expertise in international shipping and attention to detail exceeded our expectations. Highly recommended for any business.",
   },
   {
     id: 4,
@@ -38,7 +38,7 @@ const testimonials = [
     company: "Global Tech Solutions",
     image: "/images/profile-4.jpg",
     content:
-      "The level of service we receive from Secure Lanes is outstanding. Their attention to detail and proactive approach to logistics challenges has significantly improved our supply chain efficiency. They truly understand our business needs.",
+      "The level of service we receive from this shipping company is outstanding. Their attention to detail and proactive approach to logistics challenges has significantly improved our supply chain efficiency. They truly understand our business needs.",
   },
 ];
 
