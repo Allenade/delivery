@@ -28,8 +28,8 @@ export default function AdminSettings() {
 
   // Settings form state
   const [settingsForm, setSettingsForm] = useState({
-    companyName: "Secure Lanes",
-    contactEmail: "info@securelanes.com",
+    companyName: "ROUTESPEED",
+    contactEmail: "support@routespeed.com",
     contactPhone: "+1234567890",
     timezone: "UTC",
     language: "en",

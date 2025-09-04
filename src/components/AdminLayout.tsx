@@ -67,17 +67,17 @@ export default function AdminLayout({ children }: AdminLayoutProps) {
           {/* Logo */}
           <div className="flex items-center justify-between p-6 border-b border-gray-200">
             <div className="flex items-center space-x-3">
-              {/* <div className="relative w-10 h-10">
+              <div className="relative w-10 h-10">
                 <Image
-                  src="/images/logos.jpeg"
-                  alt="Secure Lanes Logo"
+                  src="/images/newlogo.jpeg"
+                  alt="ROUTESPEED Logo"
                   fill
                   className="object-contain"
                 />
-              </div> */}
+              </div>
               <div>
-                <h1 className="text-lg font-bold text-gray-900">Admin Panel</h1>
-                <p className="text-xs text-gray-500">Management System</p>
+                <h1 className="text-lg font-bold text-gray-900">ROUTESPEED</h1>
+                <p className="text-xs text-gray-500">Admin Panel</p>
               </div>
             </div>
             {/* Mobile close button */}
@@ -241,13 +241,13 @@ export default function AdminLayout({ children }: AdminLayoutProps) {
             <div className="flex items-center space-x-2">
               <div className="relative w-8 h-8">
                 <Image
-                  src="/images/logos.jpeg"
-                  alt="Secure Lanes Logo"
+                  src="/images/newlogo.jpeg"
+                  alt="ROUTESPEED Logo"
                   fill
                   className="object-contain"
                 />
               </div>
-              <span className="font-semibold text-gray-900">Admin</span>
+              <span className="font-semibold text-gray-900">ROUTESPEED</span>
             </div>
             <div className="w-10"></div> {/* Spacer for centering */}
           </div>

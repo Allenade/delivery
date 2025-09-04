@@ -426,15 +426,15 @@ export default function TrackPage() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div>
               <div className="flex items-center space-x-3 mb-4">
-                {/* <div className="relative w-12 h-12">
+                <div className="relative w-12 h-12">
                   <Image
-                    src="/images/logos.jpeg"
-                    alt="Secure Lanes Logo"
+                    src="/images/newlogo.jpeg"
+                    alt="ROUTESPEED Logo"
                     fill
                     className="object-contain"
                   />
-                </div> */}
-                <span className="text-xl font-bold">Shipping Company</span>
+                </div>
+                <span className="text-xl font-bold">ROUTESPEED</span>
               </div>
               <p className="text-gray-400">
                 Professional shipping and logistics services worldwide.
@@ -502,7 +502,7 @@ export default function TrackPage() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>© Shipping Company Copyright. All rights reserved.</p>
+            <p>© ROUTESPEED Copyright. All rights reserved.</p>
           </div>
         </div>
       </footer>

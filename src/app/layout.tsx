@@ -13,12 +13,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Shipping Company",
+  title: "ROUTESPEED",
   description: "Professional Shipping and Logistics Services",
   icons: {
-    icon: "/images/logos.jpeg",
-    shortcut: "/images/logos.jpeg",
-    apple: "/images/logos.jpeg",
+    icon: "/images/newlogo.jpeg",
+    shortcut: "/images/newlogo.jpeg",
+    apple: "/images/newlogo.jpeg",
   },
 };
 

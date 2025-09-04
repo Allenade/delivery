@@ -62,8 +62,8 @@ export default function AdminLogin() {
           <div className="flex justify-center">
             <div className="relative w-20 h-20">
               <Image
-                src="/images/logos.jpeg"
-                alt="Admin Logo"
+                src="/images/newlogo.jpeg"
+                alt="ROUTESPEED Logo"
                 fill
                 className="object-contain"
               />
@@ -73,7 +73,7 @@ export default function AdminLogin() {
             Admin Login
           </h2>
           <p className="mt-2 text-center text-sm text-gray-600">
-            Access the Secure Lanes admin dashboard
+            Access the ROUTESPEED admin dashboard
           </p>
         </div>
 
@@ -161,7 +161,7 @@ export default function AdminLogin() {
             href="/"
             className="text-sm text-purple-600 hover:text-purple-500"
           >
-            ← Back to Secure Lanes
+            ← Back to ROUTESPEED
           </Link>
         </div>
       </div>
